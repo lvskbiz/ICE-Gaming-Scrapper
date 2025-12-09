@@ -1,0 +1,64 @@
+Find out more - 
+<a class="m-exhibitors-list__items__item__footer__link u-font-weight-bold js-librarylink-entry" 
+href="javascript:openRemoteModal('exhibitors/digitain-1','ajax',{},false,'',{&quot;dimension15&quot;:&quot;
+exhibitors/digitain-1&quot;});" aria-label="Digitain" data-feathr-click-track="true" 
+data-feathr-link-aids="5446b9d5da5968f785b018c4"> 
+Find out more <i class="fa-light fa-circle-plus u-text-color-branding-pink"></i> </a>
+
+Button click -
+ <a href="exhibitor-list?page=2&amp;filters.product-categories=Blockchain &amp; 
+ metaverse,Casino,Esports,Non gaming,Poker,Sports Betting,Payments,Platform (product)&amp;
+ azLetterField=" data-page="2" element="next" class="pagination__list__item__link pagination__list__item__link--next" 
+ title="Next Page" data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"></a>
+
+Name - <h1 class="m-exhibitor-entry__item__header__infos__title">Digitain</h1>
+
+Stand - <div class="m-exhibitor-entry__item__header__infos__stand">Stand:  5K40</div>
+
+Description - <div class="m-exhibitor-entry__item__body__description"> 
+Digitain is a global leader in Sportsbook and iGaming solutions, serving online, mobile, and land-based sectors.
+With over 20 years of proven excellence, we provide partners with a world-class Sportsbook, 
+a trusted and feature-rich iGaming platform, a comprehensive payment gateway
+ — Paydrom — Virtual Sports, and other innovative solutions.</div> 
+
+Adress - <div class="m-exhibitor-entry__item__body__contacts__address"> 
+<h4>Address</h4> 15/3 avenue, Admiral Isakov Avenue <br> Yerevan <br> Armenia </div>
+
+website - <a href="https://www.digitain.com/" target="_blank" class="m-button-primary" 
+data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4">Visit website</a>
+
+facebook - <a href="https://web.facebook.com/Digitain" target="_blank" data-feathr-click-track="true"
+ data-feathr-link-aids="5446b9d5da5968f785b018c4"><i class="fab fa-facebook"></i></a>
+twitter - <a href="https://x.com/digitain" target="_blank" data-feathr-click-track="true" 
+data-feathr-link-aids="5446b9d5da5968f785b018c4"><i class="fab fa-twitter"></i></a>
+linkedin -<a href="https://www.linkedin.com/company/digitain-/" target="_blank" 
+data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"><i class="fab fa-linkedin"></i></a> 
+instagram -<a href="https://www.instagram.com/digitain_llc/" target="_blank" 
+data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"><i class="fab fa-instagram"></i></a>
+youtube - <a href="https://www.youtube.com/@digitain_llc" target="_blank" 
+data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"><i class="fab fa-youtube"></i></a>
+
+element block - <div class="m-exhibitors-list__items__item__wrapper u-background-color-branding-purple"> 
+             <div class="m-exhibitors-list__items__item__container"> 
+              <div class="m-exhibitors-list__items__item__image u-background-color-neutral-white "> 
+               <a class="js-librarylink-entry" href="javascript:openRemoteModal('exhibitors/databet','ajax',{},false,'',{&quot;dimension15&quot;:&quot;exhibitors/databet&quot;});" aria-label="Data.Bet" data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"> <img src="https://cdn.asp.events/CLIENT_CL_Gamin_A45C4908_5056_B725_6B2249A7AD85625A/sites/ice-barcelona-2026/media/libraries/exhibitors/137accc8-b008-11f0-95a806bd0f937899-logo.png/fit-in/500x9999/filters:no_upscale()" alt="Data.Bet" loading="lazy"> </a> 
+              </div> 
+              <div class="m-exhibitors-list__items__item__header-body u-background-color-branding-purple u-text-color-neutral-white u-text-center"> 
+               <div class="m-exhibitors-list__items__item__header"> 
+                <h2 class="m-exhibitors-list__items__item__header__title u-text-size-large"> <a class="m-exhibitors-list__items__item__header__title__link js-librarylink-entry" href="javascript:openRemoteModal('exhibitors/databet','ajax',{},false,'',{&quot;dimension15&quot;:&quot;exhibitors/databet&quot;});" data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"> Data.Bet </a> </h2> 
+                <div class="m-exhibitors-list__items__item__header__meta"> 
+                 <div class="m-exhibitors-list__items__item__header__meta__stand u-text-size-small">
+                   Stand: 5G31 
+                 </div> 
+                </div> 
+               </div> 
+               <div class="m-exhibitors-list__items__item__body"> 
+                <div class="m-exhibitors-list__items__item__categories"> 
+                </div> 
+               </div> 
+              </div> 
+             </div> 
+             <div class="m-exhibitors-list__items__item__footer u-background-color-branding-purple u-text-color-neutral-white u-text-center"> 
+              <a class="m-exhibitors-list__items__item__footer__link u-font-weight-bold js-librarylink-entry" href="javascript:openRemoteModal('exhibitors/databet','ajax',{},false,'',{&quot;dimension15&quot;:&quot;exhibitors/databet&quot;});" aria-label="Data.Bet" data-feathr-click-track="true" data-feathr-link-aids="5446b9d5da5968f785b018c4"> Find out more <i class="fa-light fa-circle-plus u-text-color-branding-pink"></i> </a> 
+             </div> 
+            </div>
